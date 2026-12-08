@@ -1,0 +1,368 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preparex: Preparedness and Emergency Response Information Web Platform</title>
+  <meta name="description" content="Preparedness and emergency response guide for communities around Taal Volcano, Batangas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M18 11V6a2 2 0 0 0-4 0M14 10V4a2 2 0 0 0-4 0v2M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.68-2.05L3.4 16.9a2 2 0 0 1 3.2-2.4L8 16"/></symbol>
+    <symbol id="i-call" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M9 4V3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1"/><path d="M6 8a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v11a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V8z"/><path d="M6 12h12M10 16h4"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-radio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8a6 6 0 0 1 0 8.4M7.8 16.2a6 6 0 0 1 0-8.4M19.1 4.9a10 10 0 0 1 0 14.2M4.9 19.1a10 10 0 0 1 0-14.2"/></symbol>
+    <symbol id="i-window" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 3v18M3 12h18"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H7a4 4 0 0 1-.5-7.97A6 6 0 0 1 18 10a4.5 4.5 0 0 1-.5 9z"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2.5s6 6.2 6 10.5a6 6 0 0 1-12 0c0-4.3 6-10.5 6-10.5z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 0 0-7.1 7.1L12 21l8.8-8.3a5 5 0 0 0 0-7.1z"/><path d="M7 12h3l1.5-3 2 6 1.5-3H17"/></symbol>
+    <symbol id="i-pill" viewBox="0 0 24 24"><path d="M10.5 20.5l-7-7a4.95 4.95 0 0 1 7-7l7 7a4.95 4.95 0 0 1-7 7z"/><path d="M8.5 8.5l7 7"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-siren" viewBox="0 0 24 24"><path d="M7 18v-6a5 5 0 0 1 10 0v6"/><path d="M5 18h14v3H5zM12 2v2M4.2 5.2l1.4 1.4M19.8 5.2l-1.4 1.4M2 12h2M20 12h2"/></symbol>
+    <symbol id="i-lifebuoy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="M4.9 4.9l4.3 4.3M14.8 14.8l4.3 4.3M14.8 9.2l4.3-4.3M4.9 19.1l4.3-4.3"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M9 21V10M15 21V10M19 21V10M2 10l10-7 10 7z"/></symbol>
+    <symbol id="i-triangle" viewBox="0 0 24 24"><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3.3 7L12 12l8.7-5M12 22V12"/></symbol>
+    <symbol id="i-flash" viewBox="0 0 24 24"><path d="M18 6c0 2-2 2-2 4v10a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V10c0-2-2-2-2-4V2h12z"/><path d="M6 6h12M12 12v2"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+  </svg>
+
+    <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="Preparex">
+        <span class="brand-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span>
+        <span class="brand-title" aria-hidden="true">Prepare<span class="brand-x">x</span></span>
+      </a>
+
+      <p class="tagline" data-i18n="tagline">Your safety guide for Taal, Batangas</p>
+
+      <div class="lang-toggle" aria-label="Language">
+        <button class="lang-btn active" data-lang="en" type="button" aria-pressed="true">EN</button>
+        <button class="lang-btn" data-lang="tl" type="button" aria-pressed="false">Tagalog</button>
+      </div>
+
+      <a href="tel:911" class="btn-call"><svg class="icon" aria-hidden="true"><use href="#i-call"/></svg> CALL 911</a>
+    </div>
+  </header>
+
+    <section class="alert-bar" aria-label="Alert level reference">
+    <div class="container">
+      <div class="alert-row">
+        <span class="alert-label" id="alert-label" data-i18n="alertLabel">Alert level</span>
+        <div class="alert-levels" role="group" aria-labelledby="alert-label">
+          <button class="level-btn" data-tier="0" type="button" aria-pressed="false" aria-haspopup="dialog">0-1</button>
+          <button class="level-btn active" data-tier="1" type="button" aria-pressed="true" aria-haspopup="dialog">2-3</button>
+          <button class="level-btn" data-tier="2" type="button" aria-pressed="false" aria-haspopup="dialog">4-5</button>
+        </div>
+        <a class="alert-link" href="https://www.phivolcs.dost.gov.ph/" target="_blank" rel="noopener noreferrer">
+          <span data-i18n="phivolcs">Check PHIVOLCS for current status</span> <svg class="icon" aria-hidden="true"><use href="#i-ext"/></svg>
+        </a>
+      </div>
+      <p class="alert-note" data-i18n="alertNote">Not a live warning. Selecting a number does not change the official alert.</p>
+    </div>
+  </section>
+
+  <main id="main-content">
+
+        <div id="view-home">
+
+            <section class="container hero">
+        <div class="hero-text">
+          <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> <span data-i18n="eyebrow">TAAL, BATANGAS • SAFETY STARTS HERE</span></p>
+          <h1 id="hero-title">Know. Prepare.<br>Survive.</h1>
+          <p class="hero-copy" data-i18n="heroCopy">Clear steps for you, your family and your community around Taal Volcano.</p>
+          <p class="sama" data-i18n="sama">Together, let’s be ready.</p>
+        </div>
+
+        <figure class="hero-figure">
+          <figcaption class="hero-caption" data-i18n="caption">Click the image to open the Summary page.</figcaption>
+          <a href="#summary" class="hero-link" id="hero-link" aria-label="Open the summary page"><img class="hero-photo" src="hero.jpg" alt="Illustrated landscape view of Taal Volcano and surrounding lake communities" width="1600" height="900" loading="eager" decoding="async"></a>
+        </figure>
+      </section>
+
+            <section class="container cards">
+        <a href="#what-to-do" class="card card-yellow">
+          <div class="card-top"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-hand"/></svg></span><span><svg class="icon" aria-hidden="true"><use href="#i-ext"/></svg></span></div>
+          <h2 class="card-title" data-i18n="c1Title">What To Do</h2>
+          <p class="card-text" data-i18n="c1Text">Simple steps before, during and after an eruption.</p>
+          <span class="card-link" data-i18n="c1Link">Learn the safety steps &rarr;</span>
+        </a>
+
+        <a href="#hotlines" class="card card-red">
+          <div class="card-top"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-call"/></svg></span><span><svg class="icon" aria-hidden="true"><use href="#i-ext"/></svg></span></div>
+          <h2 class="card-title" data-i18n="c2Title">Emergency Hotlines</h2>
+          <p class="card-text" data-i18n="c2Text">Find help fast. Know who to call and when.</p>
+          <span class="card-link" data-i18n="c2Link">Find a number &rarr;</span>
+        </a>
+
+        <a href="#evacuate" class="card card-blue">
+          <div class="card-top"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg></span><span><svg class="icon" aria-hidden="true"><use href="#i-ext"/></svg></span></div>
+          <h2 class="card-title" data-i18n="c3Title">Prepare &amp; Evacuate</h2>
+          <p class="card-text" data-i18n="c3Text">Pack your bag. Make a plan. Leave when told.</p>
+          <span class="card-link" data-i18n="c3Link">Make your safety plan &rarr;</span>
+        </a>
+      </section>
+
+            <section class="plan-band">
+        <div class="container">
+          <h2 class="plan-title" data-i18n="planTitle">A small plan. A safer family.</h2>
+          <div class="quiz-cards" id="quiz-cards"></div>
+        </div>
+      </section>
+
+            <div class="danger-bar">
+        <div class="container danger-inner">
+          <svg class="icon" aria-hidden="true"><use href="#i-triangle"/></svg>
+          <span data-i18n="dangerBar">Volcano Island is a permanent danger zone. Do not enter. Follow official PHIVOLCS and LGU instructions.</span>
+        </div>
+      </div>
+    </div>
+
+        <section id="view-guide" class="guide" hidden>
+      <p class="crumb"><a href="#" class="back-btn"><span class="back-icon" aria-hidden="true"><svg class="icon"><use href="#i-arrow-left"/></svg></span><span data-i18n="crumbHome">Back to home</span></a><span class="crumb-here" data-i18n="crumbHere">Safety guide</span></p>
+      <h2 class="guide-title" data-i18n="guideTitle">Your Taal safety guide</h2>
+      <p class="guide-sub" data-i18n="guideSub">Learn the steps. Find help. Get ready to leave safely.</p>
+
+      <div class="section-btns">
+        <button class="section-btn sb-yellow" data-panel="what-to-do" type="button" aria-expanded="false" aria-controls="panel-what-to-do"><svg class="icon" aria-hidden="true"><use href="#i-hand"/></svg> <span data-i18n="c1Title">What To Do</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+        <button class="section-btn sb-red" data-panel="hotlines" type="button" aria-expanded="false" aria-controls="panel-hotlines"><svg class="icon" aria-hidden="true"><use href="#i-call"/></svg> <span data-i18n="c2Title">Emergency Hotlines</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+        <button class="section-btn sb-blue" data-panel="evacuate" type="button" aria-expanded="false" aria-controls="panel-evacuate"><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg> <span data-i18n="c3Title">Prepare &amp; Evacuate</span><svg class="icon chev" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+      </div>
+
+            <section class="panel panel-yellow" id="panel-what-to-do" hidden>
+        <header class="panel-head">
+          <div>
+            <h3 id="panel-what-to-do-title" data-i18n="c1Title">What To Do</h3>
+          </div>
+          <button class="collapse-btn" type="button" aria-label="Close section"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+        </header>
+        <div class="panel-body">
+          <p data-i18n="intro">Take one step at a time. Tick a box when you understand it.</p>
+          <nav id="lesson-tabs" class="lesson-tabs" aria-label="Lessons" role="tablist"></nav>
+          <div id="lessons"></div>
+          <p class="notice"><svg class="icon" aria-hidden="true"><use href="#i-triangle"/></svg> <span data-i18n="notice">N95 masks help with ash particles. They do not filter volcanic gases. Follow official health and evacuation advice.</span></p>
+        </div>
+      </section>
+
+            <section class="panel panel-red" id="panel-hotlines" hidden>
+        <header class="panel-head">
+          <div>
+            <h3 id="panel-hotlines-title" data-i18n="c2Title">Emergency Hotlines</h3>
+          </div>
+          <button class="collapse-btn" type="button" aria-label="Close section"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+        </header>
+        <div class="panel-body">
+          <p class="urgent" data-i18n="hUrgent">Need urgent help? Call 911 first.</p>
+          <p data-i18n="hIntro">Say your location and what happened. Monitoring trunklines provide information; they are not emergency rescue numbers.</p>
+
+          <h4 class="hl-heading"><svg class="icon" aria-hidden="true"><use href="#i-siren"/></svg> <span data-i18n="hNational">National Emergency</span></h4>
+          <div class="hotline-card">
+            <h5 data-i18n="hNationalName">National emergency hotline</h5>
+            <p class="hl-num">911</p>
+            <p class="hl-desc" data-i18n="hNationalDesc">For urgent rescue, police, fire or medical help.</p>
+            <div class="hl-actions">
+              <a class="call-btn" href="tel:911"><svg class="icon" aria-hidden="true"><use href="#i-call"/></svg> <span data-i18n="hCall911">Call 911</span></a>
+              <button class="copy-btn" type="button" data-copy="911"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg> <span class="copy-label" data-i18n="hCopy">Copy</span></button>
+            </div>
+            <p class="hl-src"><span data-i18n="hSrc">Official source:</span> ehotlines.e.gov.ph</p>
+          </div>
+
+          <h4 class="hl-heading"><svg class="icon" aria-hidden="true"><use href="#i-radio"/></svg> <span data-i18n="hMonitor">Volcano &amp; Weather Monitoring</span></h4>
+          <div class="grid2">
+            <div class="hotline-card">
+              <h5>PHIVOLCS</h5>
+              <p class="hl-num">(02) 8426-1468</p>
+              <p class="hl-desc" data-i18n="hPhivolcsDesc">Agency trunkline. Volcano information, not rescue dispatch.</p>
+              <div class="hl-actions">
+                <a class="call-btn" href="tel:+63284261468"><svg class="icon" aria-hidden="true"><use href="#i-call"/></svg> <span data-i18n="hCall">Call</span></a>
+                <button class="copy-btn" type="button" data-copy="(02) 8426-1468"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg> <span class="copy-label" data-i18n="hCopy">Copy</span></button>
+              </div>
+              <p class="hl-src"><span data-i18n="hSrc">Official source:</span> PHIVOLCS manual, 2022</p>
+            </div>
+
+            <div class="hotline-card">
+              <h5>PAGASA</h5>
+              <p class="hl-num">(02) 8284-0800</p>
+              <p class="hl-desc" data-i18n="hPagasaDesc">Agency trunkline. Weather information, not rescue dispatch.</p>
+              <div class="hl-actions">
+                <a class="call-btn" href="tel:+63282840800"><svg class="icon" aria-hidden="true"><use href="#i-call"/></svg> <span data-i18n="hCall">Call</span></a>
+                <button class="copy-btn" type="button" data-copy="(02) 8284-0800"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg> <span class="copy-label" data-i18n="hCopy">Copy</span></button>
+              </div>
+              <p class="hl-src"><span data-i18n="hSrc">Official source:</span> PHIVOLCS manual, 2022</p>
+            </div>
+          </div>
+
+          <h4 class="hl-heading"><svg class="icon" aria-hidden="true"><use href="#i-lifebuoy"/></svg> <span data-i18n="hResponse">Disaster Response</span></h4>
+          <div class="hotline-card">
+            <h5>Philippine Red Cross</h5>
+            <p class="hl-num"><a href="tel:143">143</a></p>
+            <p class="hl-num2"><a href="tel:+63287902300">(02) 8790-2300</a></p>
+            <p class="hl-desc" data-i18n="hPrcDesc">Contact the Operations Center for assistance.</p>
+            <div class="hl-actions">
+              <a class="call-btn" href="tel:143"><svg class="icon" aria-hidden="true"><use href="#i-call"/></svg> <span data-i18n="hCall">Call</span></a>
+              <button class="copy-btn" type="button" data-copy="143"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg> <span class="copy-label" data-i18n="hCopy">Copy</span></button>
+            </div>
+            <p class="hl-src"><span data-i18n="hSrc">Official source:</span> redcross.org.ph/operations-center</p>
+          </div>
+
+          <h4 class="hl-heading"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg> <span data-i18n="hFire">Fire &amp; Police</span></h4>
+          <div class="grid2">
+            <div class="hotline-card">
+              <h5>Bureau of Fire Protection</h5>
+              <p class="hl-num"><a href="tel:+63284260219">(02) 8426-0219</a></p>
+              <p class="hl-num2"><a href="tel:+63284260246">(02) 8426-0246</a></p>
+              <p class="hl-desc" data-i18n="hBfpDesc">BFP contact numbers. For an urgent fire emergency, call 911.</p>
+              <div class="hl-actions">
+                <a class="call-btn" href="tel:+63284260219"><svg class="icon" aria-hidden="true"><use href="#i-call"/></svg> <span data-i18n="hCall">Call</span></a>
+                <button class="copy-btn" type="button" data-copy="(02) 8426-0219"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg> <span class="copy-label" data-i18n="hCopy">Copy</span></button>
+              </div>
+              <p class="hl-src"><span data-i18n="hSrc">Official source:</span> ehotlines.e.gov.ph</p>
+            </div>
+
+            <div class="hotline-card">
+              <h5 data-i18n="hPoliceName">Police emergency</h5>
+              <p class="hl-num">911</p>
+              <p class="hl-desc" data-i18n="hPoliceDesc">For urgent police help, use the national emergency hotline.</p>
+              <div class="hl-actions">
+                <a class="call-btn" href="tel:911"><svg class="icon" aria-hidden="true"><use href="#i-call"/></svg> <span data-i18n="hCall911">Call 911</span></a>
+                <button class="copy-btn" type="button" data-copy="911"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg> <span class="copy-label" data-i18n="hCopy">Copy</span></button>
+              </div>
+              <p class="hl-src" data-i18n="hRouting">National emergency routing</p>
+            </div>
+          </div>
+
+          <h4 class="hl-heading"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg> <span data-i18n="hHealth">Health</span></h4>
+          <div class="hotline-card">
+            <h5 data-i18n="hMedName">Medical emergency</h5>
+            <p class="hl-num">911</p>
+            <p class="hl-desc" data-i18n="hMedDesc">For urgent medical help or breathing trouble, call 911.</p>
+            <div class="hl-actions">
+              <a class="call-btn" href="tel:911"><svg class="icon" aria-hidden="true"><use href="#i-call"/></svg> <span data-i18n="hCall911">Call 911</span></a>
+              <button class="copy-btn" type="button" data-copy="911"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg> <span class="copy-label" data-i18n="hCopy">Copy</span></button>
+            </div>
+            <p class="hl-src" data-i18n="hRouting">National emergency routing</p>
+          </div>
+
+          <h4 class="hl-heading"><svg class="icon" aria-hidden="true"><use href="#i-building"/></svg> <span data-i18n="hLgu">Local LGU / MDRRMO</span></h4>
+          <div class="hotline-card">
+            <h5 data-i18n="hLguTitle">Your municipal disaster office</h5>
+            <select id="lgu-select" class="lgu-select" aria-label="Choose your municipality">
+              <option value="" data-i18n="hChoose">Choose your municipality</option>
+            </select>
+            <p class="hl-desc" id="lgu-hint" data-i18n="hPickText">Choose your municipality to see its hotline numbers. For urgent help, call 911.</p>
+          </div>
+          <div id="lgu-result"></div>
+        </div>
+      </section>
+
+            <section class="panel panel-blue" id="panel-evacuate" hidden>
+        <header class="panel-head">
+          <div>
+            <h3 id="panel-evacuate-title" data-i18n="c3Title">Prepare &amp; Evacuate</h3>
+          </div>
+          <button class="collapse-btn" type="button" aria-label="Close section"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+        </header>
+        <div class="panel-body">
+
+          <h4 class="pe-heading" data-i18n="peLevelsH">Understand alert levels</h4>
+          <p class="pe-note" data-i18n="peNoteAlert">A reference, not today's status. Check PHIVOLCS. Follow LGU evacuation orders at any alert level.</p>
+          <div class="grid3" id="pe-levels"></div>
+          <p class="banner"><svg class="icon" aria-hidden="true"><use href="#i-triangle"/></svg> <span data-i18n="peDanger">Volcano Island is a permanent danger zone. Do not enter, even at a low alert level.</span></p>
+
+          <h4 class="pe-heading" data-i18n="peLeaveH">When told to leave</h4>
+          <div class="grid3" id="pe-steps"></div>
+
+          <div class="grid2">
+            <div class="box dashed">
+              <h5 data-i18n="peEvacTitle">Your evacuation site</h5>
+              <p id="evac-text"></p>
+              <button class="small-btn" id="evac-edit" type="button"></button>
+              <form id="evac-form" hidden>
+                <input type="text" id="evac-input" maxlength="120" autocomplete="off" spellcheck="false">
+                <div class="form-buttons">
+                  <button type="submit" class="small-btn solid" data-i18n="peSave">Save</button>
+                  <button type="button" class="small-btn" id="evac-clear" data-i18n="peClear">Clear</button>
+                  <button type="button" class="small-btn" id="evac-cancel" data-i18n="peCancel">Cancel</button>
+                </div>
+              </form>
+              <p class="local-note" data-i18n="peLocal">Saved only on this device.</p>
+            </div>
+
+            <div class="box dashed">
+              <h5 data-i18n="peFamTitle">Your family contact</h5>
+              <p id="fam-text"></p>
+              <button class="small-btn" id="fam-edit" type="button"></button>
+              <form id="fam-form" hidden>
+                <input type="text" id="fam-name" maxlength="60" autocomplete="name">
+                <input type="tel" id="fam-phone" maxlength="30" autocomplete="tel" inputmode="tel">
+                <div class="form-buttons">
+                  <button type="submit" class="small-btn solid" data-i18n="peSave">Save</button>
+                  <button type="button" class="small-btn" id="fam-clear" data-i18n="peClear">Clear</button>
+                  <button type="button" class="small-btn" id="fam-cancel" data-i18n="peCancel">Cancel</button>
+                </div>
+              </form>
+              <p class="local-note" data-i18n="peLocal">Saved only on this device.</p>
+            </div>
+          </div>
+
+          <h4 class="pe-heading" data-i18n="peBagH">Pack your go-bag</h4>
+          <p data-i18n="peBagIntro">Keep it easy to carry. Add what babies, older people and pets in your household need.</p>
+          <div class="grid2" id="pe-bag"></div>
+          <p class="pe-count" id="pe-count"></p>
+          <p data-i18n="peDisclaimer">Use the official PHIVOLCS Taal Volcano alert-level guidance and your LGU's evacuation instructions. Confirm local details before sharing this guide.</p>
+        </div>
+      </section>
+
+    </section>
+
+
+    <section id="view-summary" class="summary" hidden>
+      <p class="crumb"><a href="#" class="back-btn"><span class="back-icon" aria-hidden="true"><svg class="icon"><use href="#i-arrow-left"/></svg></span><span data-i18n="crumbHome">Back to home</span></a><span class="crumb-here" data-i18n="crumbSummary">Summary</span></p>
+      <header class="sum-head">
+        <h2 class="sum-title" data-i18n="sumTitle">Summary</h2>
+        <p data-i18n="sumSub">The most important things to know about Taal Volcano, all in one place.</p>
+      </header>
+      <div class="sum-body" id="summary-body"></div>
+    </section>
+  </main>
+
+    <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <p class="footer-brand" data-i18n="footBrand">Preparex / Always ready.</p>
+      <nav class="footer-links">
+        <a href="https://www.phivolcs.dost.gov.ph/" target="_blank" rel="noopener noreferrer">PHIVOLCS <svg class="icon" aria-hidden="true"><use href="#i-ext"/></svg></a>
+        <a href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">PAGASA <svg class="icon" aria-hidden="true"><use href="#i-ext"/></svg></a>
+        <a href="https://redcross.org.ph/" target="_blank" rel="noopener noreferrer">Philippine Red Cross <svg class="icon" aria-hidden="true"><use href="#i-ext"/></svg></a>
+        <a href="https://ehotlines.e.gov.ph/" target="_blank" rel="noopener noreferrer"><span data-i18n="footDir">Official government emergency directory</span> <svg class="icon" aria-hidden="true"><use href="#i-ext"/></svg></a>
+      </nav>
+      <p class="footer-tip" data-i18n="footTip">Tip: Click the Taal Volcano image on the home page to open the Summary page.</p>
+      <p data-i18n="footDisclaimer">A community preparedness template, not a live warning service. Follow official PHIVOLCS and LGU instructions. Alert levels do not replace evacuation orders.</p>
+    </div>
+  </footer>
+
+    <dialog id="modal" class="modal" aria-labelledby="modal-title">
+    <div class="modal-inner" id="modal-box"></div>
+  </dialog>
+
+  <noscript>
+    <p class="noscript-note">JavaScript is needed for language switching, quizzes, checklists, and saved personal notes. Basic hotline links still work.</p>
+  </noscript>
+  <script src="script.js"></script>
+</body>
+</html>
